@@ -2,7 +2,7 @@
 ## About Me ##
 Computer Science Graduate (Caleb University)| ML Research | Building Computer Vision Applications.
 
-- Currently working on  the Implementation of the LeNet 5 Architecture from the Novel Deep LeNet5- Convolutional Neural Network Model for Image Recognition Paper.
+- Aspiring computational pathology researcher.
 -  Diving deep into PyTorch, Computer Vision and ViTs architecture.
 -  Open to collaborating on AI/ML projects and Research implementations.
 -   Reach me: alafiade@gmail.com
