@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#08111f"/>
+      <stop offset="1" stop-color="#10283e"/>
+    </linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" fill="none" stroke="#58a6ff" stroke-opacity=".09" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="tissue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e8aeb1"/>
+      <stop offset=".55" stop-color="#cfa7c5"/>
+      <stop offset="1" stop-color="#a9bde9"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="300" fill="url(#bg)"/>
+  <rect width="1200" height="300" fill="url(#grid)"/>
+  <rect x="770" y="18" width="410" height="264" rx="18" fill="#d9b1bd" stroke="#58a6ff" stroke-width="3"/>
+  <rect x="790" y="38" width="370" height="224" rx="12" fill="url(#tissue)"/>
+  <g fill="#6f3b78" fill-opacity=".82" stroke="#4b2555" stroke-width="2">
+    <ellipse cx="845" cy="85" rx="15" ry="21" transform="rotate(-20 845 85)"/><ellipse cx="901" cy="61" rx="12" ry="17"/><ellipse cx="954" cy="94" rx="18" ry="12" transform="rotate(25 954 94)"/><ellipse cx="1017" cy="65" rx="13" ry="20"/><ellipse cx="1092" cy="93" rx="17" ry="13" transform="rotate(-30 1092 93)"/><ellipse cx="1122" cy="150" rx="14" ry="19"/><ellipse cx="1055" cy="176" rx="19" ry="12"/><ellipse cx="982" cy="150" rx="13" ry="18"/><ellipse cx="921" cy="202" rx="17" ry="12"/><ellipse cx="853" cy="178" rx="12" ry="18"/><ellipse cx="812" cy="230" rx="16" ry="11"/><ellipse cx="1095" cy="226" rx="13" ry="17"/><ellipse cx="1014" cy="238" rx="18" ry="12"/><ellipse cx="885" cy="135" rx="11" ry="16"/><ellipse cx="946" cy="234" rx="12" ry="17"/>
+  </g>
+  <g fill="#f2dce6" fill-opacity=".55">
+    <circle cx="830" cy="55" r="4"/><circle cx="883" cy="116" r="5"/><circle cx="1028" cy="118" r="4"/><circle cx="1110" cy="190" r="5"/><circle cx="944" cy="186" r="4"/><circle cx="870" cy="226" r="5"/><circle cx="1080" cy="42" r="4"/><circle cx="1000" cy="208" r="5"/>
+  </g>
+  <rect x="780" y="28" width="390" height="244" rx="12" fill="none" stroke="#fff" stroke-opacity=".18"/>
+  <text x="56" y="92" fill="#f0f6ff" font-family="monospace" font-size="36" font-weight="700">COMPUTATIONAL CANCER RESEARCH</text>
+  <text x="58" y="132" fill="#58a6ff" font-family="monospace" font-size="20">WHOLE-SLIDE IMAGING / DIGITAL PATHOLOGY</text>
+  <g font-family="monospace" font-size="16">
+    <text x="58" y="184" fill="#d4dce8">01  WSI TILING</text>
+    <text x="58" y="214" fill="#d4dce8">02  STAIN NORMALIZATION</text>
+    <text x="58" y="244" fill="#d4dce8">03  PATHOLOGY FOUNDATION MODELS</text>
+  </g>
+  <circle cx="740" cy="184" r="6" fill="#58a6ff"/><path d="M740 184H770" stroke="#58a6ff" stroke-width="2"/>
+</svg>

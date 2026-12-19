@@ -1,7 +1,11 @@
-# Olukayode Alafiade
+<p align="center">
+  <img src="./assets/wsi-banner.svg" alt="Computational cancer research: whole-slide imaging, stain normalization, and pathology foundation models" width="100%" />
+</p>
+
+<h1 align="center">OLUKAYODE ALAFIADE</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=ML+Researcher;Computer+Vision+Engineer;Computational+Pathology+Enthusiast" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=23&pause=1000&color=58A6FF&center=true&vCenter=true&width=760&lines=Computational+Cancer+Researcher;Digital+Pathology+%7C+Computer+Vision;Machine+Learning+for+Cancer+Diagnostics" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -9,29 +13,34 @@
   <a href="https://www.linkedin.com/in/alafiade-olukayode-b84192416"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 </p>
 
-Computer Science graduate from Caleb University, building intelligent vision systems and exploring how machine learning can improve pathology and healthcare.
+Computer Science graduate from Caleb University and machine learning researcher focused on **computational cancer research**, digital pathology, and vision-based diagnostic intelligence.
 
-## About
+## Research Direction
 
-- Aspiring computational pathology researcher
-- Working with PyTorch, computer vision, and Vision Transformer architectures
-- Exploring whole-slide imaging, stain normalization, and pathology foundation models
-- Open to meaningful AI/ML research and collaboration
+- Developing computer vision workflows for whole-slide histopathology images
+- Studying tile extraction, stain normalization, and representation learning
+- Comparing OpenSlide and LazySlide pipelines
+- Exploring pathology foundation models for cancer diagnosis and biomarker discovery
 
-## Current Focus
+## Cancer Imaging Pipeline
 
 ```text
-Whole-Slide Imaging  -->  Tiling  -->  Stain Normalization  -->  Foundation Models
-                              |               |
-                         OpenSlide        Macenko / Reinhard
-                         LazySlide
+WHOLE-SLIDE IMAGE
+       |
+       v
+TILE EXTRACTION ------ OpenSlide / LazySlide
+       |
+       v
+STAIN NORMALIZATION - Macenko / Reinhard
+       |
+       v
+VISION MODEL -------- PyTorch / Vision Transformers
+       |
+       v
+DIAGNOSTIC INSIGHTS - Representation / Classification
 ```
 
-- Comparing low-level and high-level whole-slide image workflows
-- Studying tiling strategies and stain normalization
-- Reading about UNI, CONCH, and Virchow pathology models
-
-## Tech Stack
+## Research Stack
 
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
@@ -44,12 +53,14 @@ Whole-Slide Imaging  -->  Tiling  -->  Stain Normalization  -->  Foundation Mode
 
 **Digital pathology:** OpenSlide · LazySlide · StainTools
 
-## Let’s Connect
+**Foundation models:** UNI · CONCH · Virchow
 
-I am interested in computer vision, computational pathology, research implementations, and open-source ML projects.
+## Collaboration
+
+I am interested in computational pathology, cancer imaging, research implementations, and open-source machine learning projects.
 
 <p align="center">
-  <a href="mailto:alafiade@gmail.com"><strong>Say hello</strong></a>
+  <a href="mailto:alafiade@gmail.com"><strong>Contact</strong></a>
   ·
-  <a href="https://www.linkedin.com/in/alafiade-olukayode-b84192416"><strong>Connect on LinkedIn</strong></a>
+  <a href="https://www.linkedin.com/in/alafiade-olukayode-b84192416"><strong>LinkedIn</strong></a>
 </p>
